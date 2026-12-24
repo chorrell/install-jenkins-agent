@@ -3,20 +3,6 @@
 A bash script that installs a Jenkins permanent agent (`agent.jar`) on a Linux
 node and registers it as a systemd service.
 
-## Project Layout
-
-```text
-.
-├── install-jenkins-agent.sh   # Main script (must be run with sudo)
-├── README.md
-├── LICENSE
-├── .pre-commit-config.yaml
-├── .markdownlint.yaml
-└── .github/workflows/
-    ├── shellcheck.yml
-    └── markdownlint.yml
-```
-
 ## Usage
 
 ```bash
