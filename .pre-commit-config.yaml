@@ -5,7 +5,7 @@ repos:
       - id: gitleaks
 
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: v0.24.2
+    rev: v0.25.0
     hooks:
       - id: markdownlint-cli2-docker
 
@@ -20,14 +20,14 @@ repos:
       - id: mixed-line-ending
 
   - repo: https://github.com/koalaman/shellcheck-precommit
-    rev: v0.11.0
+    rev: v0.12.0
     hooks:
       - id: shellcheck
         types: [shell]
         files: \.(sh|bats)$
 
   - repo: https://github.com/scop/pre-commit-shfmt
-    rev: v3.14.1-1
+    rev: v3.15.0-1
     hooks:
       - id: shfmt
         args: [-sr, -i, '2', -w, -ci]
